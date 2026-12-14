@@ -3,6 +3,7 @@ import { FaCalendarCheck, FaArrowRight, FaHeart, FaUsers } from "react-icons/fa"
 import { GiSprout } from "react-icons/gi";
 import { FaLocationDot } from "react-icons/fa6";
 import styles from "./Hero.module.css";
+import ClosureNotice from "./ClosureNotice";
 
 // Replace this with your own image (put the file in /public/images/)
 const HERO_IMAGE = "/hero/logo.jpeg";
@@ -14,6 +15,7 @@ export default function Hero() {
       style={{ "--hero-image": `url(${HERO_IMAGE})` }}
       id="home"
     >
+      <ClosureNotice />
       <div className={styles.overlay} />
 
       <div className={styles.content}>
